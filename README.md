@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sheetal Carpenter</h1>
 <h3 align="center">A passionate Java Developer from India</h3>
 
-- 🌱 I’m currently learning **Java,SpringBoot**
+- 🌱 I’m currently learning **Java,MySql,SpringBoot**
 
 - 📫 How to reach me **sheetalcarpenter16@gmail.com**
 
